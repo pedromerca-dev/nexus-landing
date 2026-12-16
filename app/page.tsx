@@ -29,7 +29,7 @@ const faqs = [
 
 function Logo({ footer = false }: { footer?: boolean }) {
   return <a className={`brand ${footer ? 'brand-footer' : ''}`} href="#inicio" aria-label="NEXUS, inicio">
-    <Image src="/assets/nexus-logo.png" alt="NEXUS" width={footer ? 116 : 112} height={footer ? 76 : 76} className="brand-logo" priority={!footer} />
+    <Image src="/assets/nexus-logo.png" alt="NEXUS" width={footer ? 116 : 126} height={footer ? 76 : 68} className="brand-logo" priority={!footer} />
   </a>;
 }
 
@@ -73,7 +73,7 @@ export default function Home() {
     else document.querySelector('#planes')?.scrollIntoView({ behavior: 'smooth' });
   };
 
-  return <main>
+  return <main className="nexus-editorial" data-motion="moderate">
     <header className="site-header">
       <div className="header-inner"><Logo/>
         <nav className={menuOpen ? 'nav nav-open' : 'nav'}>
